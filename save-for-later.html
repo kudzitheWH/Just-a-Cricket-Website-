@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Saved Items - Cricket Passion</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>📂 My Saved Items</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">📘 About</a></li>
+        <li><a href="contact.html">📩 Contact</a></li>
+        <li><a href="save-for-later.html" class="active">💾 Saved</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="highlight-block">
+      <h2>Items You Saved for Later</h2>
+      <p>Here’s everything you’ve marked to check out later.</p>
+
+      <!-- container the script will fill with a <ul>…</ul> -->
+      <div id="saved-items"></div>
+
+      <button id="clear-saved">🗑️ Clear All Saved Items</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Cricket Passion</p>
+  </footer>
+
+  <!-- Scripts (single include each) -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

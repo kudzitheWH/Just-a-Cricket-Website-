@@ -1,0 +1,60 @@
+p<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About - Cricket Passion</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>📘 About Cricket Passion</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html" class="active">📘 About</a></li>
+        <li><a href="contact.html">📩 Contact</a></li>
+        <li class="dropdown">
+          <a href="#">⚙️ More ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="save-for-later.html">💾 Saved Items</a></li>
+            <li><a href="https://www.espncricinfo.com/" target="_blank">🌍 CricInfo</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Why I Built This Site</h2>
+      <p>This website is my way of celebrating the beautiful game of cricket and sharing it with fellow fans worldwide.</p>
+      
+      <button class="toggle-btn" data-target="#extra-about">👁️ Show/Hide More</button>
+      <div id="extra-about" style="display:none;">
+        <p>I grew up watching cricket legends — from Lara’s elegance to AB’s fearless shots — and wanted to create a space to relive those moments with others.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Join the Journey</h2>
+      <button class="save-btn" data-id="about-page">💾 Save this Page</button>
+      <span class="likes-count">❤️ 0</span>
+      <button class="like-btn" data-id="about-page">👍 Like</button>
+      
+      <h3>Comments</h3>
+      <ul id="comments-about-page"></ul>
+      <form class="comment-form" data-id="about-page">s
+        <input type="text" placeholder="Drop your thoughts..." required />
+        <button type="submit">Post</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Cricket Passion</p>
+  </footer>
+</body>
+</html>
